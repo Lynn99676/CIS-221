@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+</head>
+<body>
+
+<h2>Music Lover Registration</h2>
+
+<form action="" method="post" name="registration">
+
+  
+  <label>Full Name:
+    <input type="text" name="Username" placeholder="Enter your name here" maxlength="30">
+  </label>
+  <br><br>
+
+  
+  <label>Password:
+    <input type="password" name="password" placeholder="Enter your password" maxlength="10">
+  </label>
+  <br><br>
+
+  
+  
+
+  
+  <fieldset>
+    <legend>Select your favorite genre:</legend>
+    <label><input type="radio" name="genre" value="rock" checked> Rock</label>
+    <label><input type="radio" name="genre" value="pop"> Pop</label>
+    <label><input type="radio" name="genre" value="jazz"> Jazz</label>
+  </fieldset>
+  <br>
+
+ 
+  <fieldset>
+    <legend>Choose your music platforms:</legend>
+    <label><input type="checkbox" name="service" value="itunes" checked> iTunes</label>
+    <label><input type="checkbox" name="service" value="lastfm"> Last.fm</label>
+    <label><input type="checkbox" name="service" value="spotify"> Spotify</label>
+  </fieldset>
+  <br>
+
+  
+  <label>Favorite Instrument:
+    <select name="instrument">
+      <option value="guitar">Guitar</option>
+      <option value="piano">Piano</option>
+      <option value="drums">Drums</option>
+      <option value="violin">Violin</option>
+    </select>
+  </label>
+  <br><br>
+
+  
+  <label>Upload your profile picture:
+    <input type="file" name="profile_pic">
+  </label>
+  <br><br>
+
+
+  <label>Birthday:
+    <input type="date" name="dob">
+  </label>
+  <br><br>
+
+  
+  
+
+ 
+  <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
